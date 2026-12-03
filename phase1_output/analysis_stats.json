@@ -1,0 +1,1079 @@
+{
+ "summary_rows": [
+  {
+   "corpus": "ALL",
+   "version": "RAW (whitespace, S0)",
+   "tokens": 43476391,
+   "types": 4705576,
+   "ttr": 0.108233,
+   "hapax": 3080515,
+   "hapax_pct_of_types": 65.47,
+   "guiraud_R": 713.65
+  },
+  {
+   "corpus": "ALL",
+   "version": "after punctuation split (S5)",
+   "tokens": 42098111,
+   "types": 3139543,
+   "ttr": 0.074577,
+   "hapax": 1882286,
+   "hapax_pct_of_types": 59.95,
+   "guiraud_R": 483.88
+  },
+  {
+   "corpus": "ALL",
+   "version": "CLEAN (S8)",
+   "tokens": 40075035,
+   "types": 2962630,
+   "ttr": 0.073927,
+   "hapax": 1763813,
+   "hapax_pct_of_types": 59.54,
+   "guiraud_R": 467.99
+  },
+  {
+   "corpus": "wiki",
+   "version": "RAW (S0)",
+   "tokens": 20801468,
+   "types": 2614824,
+   "ttr": 0.125704,
+   "hapax": 1828554,
+   "hapax_pct_of_types": 69.93,
+   "guiraud_R": 573.32
+  },
+  {
+   "corpus": "wiki",
+   "version": "CLEAN (S8)",
+   "tokens": 18870833,
+   "types": 1592505,
+   "ttr": 0.08439,
+   "hapax": 1014494,
+   "hapax_pct_of_types": 63.7,
+   "guiraud_R": 366.59
+  },
+  {
+   "corpus": "lit",
+   "version": "RAW (S0)",
+   "tokens": 10674722,
+   "types": 1934927,
+   "ttr": 0.181263,
+   "hapax": 1363691,
+   "hapax_pct_of_types": 70.48,
+   "guiraud_R": 592.22
+  },
+  {
+   "corpus": "lit",
+   "version": "CLEAN (S8)",
+   "tokens": 10243027,
+   "types": 1456125,
+   "ttr": 0.142158,
+   "hapax": 971996,
+   "hapax_pct_of_types": 66.75,
+   "guiraud_R": 454.97
+  },
+  {
+   "corpus": "web",
+   "version": "RAW (S0)",
+   "tokens": 12000201,
+   "types": 1466414,
+   "ttr": 0.122199,
+   "hapax": 1013452,
+   "hapax_pct_of_types": 69.11,
+   "guiraud_R": 423.31
+  },
+  {
+   "corpus": "web",
+   "version": "CLEAN (S8)",
+   "tokens": 10961175,
+   "types": 993323,
+   "ttr": 0.090622,
+   "hapax": 649832,
+   "hapax_pct_of_types": 65.42,
+   "guiraud_R": 300.03
+  }
+ ],
+ "coverage_raw": [
+  {
+   "coverage_%": 10,
+   "types_needed": 46,
+   "%_of_vocabulary": 0.001,
+   "actual_coverage_%": 10.022
+  },
+  {
+   "coverage_%": 20,
+   "types_needed": 299,
+   "%_of_vocabulary": 0.006,
+   "actual_coverage_%": 20.017
+  },
+  {
+   "coverage_%": 25,
+   "types_needed": 587,
+   "%_of_vocabulary": 0.012,
+   "actual_coverage_%": 25.004
+  },
+  {
+   "coverage_%": 30,
+   "types_needed": 1069,
+   "%_of_vocabulary": 0.023,
+   "actual_coverage_%": 30.004
+  },
+  {
+   "coverage_%": 40,
+   "types_needed": 3016,
+   "%_of_vocabulary": 0.064,
+   "actual_coverage_%": 40.003
+  },
+  {
+   "coverage_%": 50,
+   "types_needed": 7599,
+   "%_of_vocabulary": 0.161,
+   "actual_coverage_%": 50.0
+  },
+  {
+   "coverage_%": 60,
+   "types_needed": 18909,
+   "%_of_vocabulary": 0.402,
+   "actual_coverage_%": 60.001
+  },
+  {
+   "coverage_%": 70,
+   "types_needed": 51595,
+   "%_of_vocabulary": 1.096,
+   "actual_coverage_%": 70.0
+  },
+  {
+   "coverage_%": 75,
+   "types_needed": 92510,
+   "%_of_vocabulary": 1.966,
+   "actual_coverage_%": 75.0
+  },
+  {
+   "coverage_%": 80,
+   "types_needed": 181759,
+   "%_of_vocabulary": 3.863,
+   "actual_coverage_%": 80.0
+  },
+  {
+   "coverage_%": 85,
+   "types_needed": 399938,
+   "%_of_vocabulary": 8.499,
+   "actual_coverage_%": 85.0
+  },
+  {
+   "coverage_%": 90,
+   "types_needed": 991499,
+   "%_of_vocabulary": 21.071,
+   "actual_coverage_%": 90.0
+  },
+  {
+   "coverage_%": 95,
+   "types_needed": 2531757,
+   "%_of_vocabulary": 53.803,
+   "actual_coverage_%": 95.0
+  },
+  {
+   "coverage_%": 98,
+   "types_needed": 3836049,
+   "%_of_vocabulary": 81.521,
+   "actual_coverage_%": 98.0
+  },
+  {
+   "coverage_%": 99,
+   "types_needed": 4270813,
+   "%_of_vocabulary": 90.761,
+   "actual_coverage_%": 99.0
+  },
+  {
+   "coverage_%": 100,
+   "types_needed": 4705576,
+   "%_of_vocabulary": 100.0,
+   "actual_coverage_%": 100.0
+  }
+ ],
+ "coverage_clean": [
+  {
+   "coverage_%": 10,
+   "types_needed": 38,
+   "%_of_vocabulary": 0.001,
+   "actual_coverage_%": 10.088
+  },
+  {
+   "coverage_%": 20,
+   "types_needed": 231,
+   "%_of_vocabulary": 0.008,
+   "actual_coverage_%": 20.014
+  },
+  {
+   "coverage_%": 25,
+   "types_needed": 439,
+   "%_of_vocabulary": 0.015,
+   "actual_coverage_%": 25.015
+  },
+  {
+   "coverage_%": 30,
+   "types_needed": 763,
+   "%_of_vocabulary": 0.026,
+   "actual_coverage_%": 30.007
+  },
+  {
+   "coverage_%": 40,
+   "types_needed": 2007,
+   "%_of_vocabulary": 0.068,
+   "actual_coverage_%": 40.005
+  },
+  {
+   "coverage_%": 50,
+   "types_needed": 4738,
+   "%_of_vocabulary": 0.16,
+   "actual_coverage_%": 50.001
+  },
+  {
+   "coverage_%": 60,
+   "types_needed": 10814,
+   "%_of_vocabulary": 0.365,
+   "actual_coverage_%": 60.0
+  },
+  {
+   "coverage_%": 70,
+   "types_needed": 26098,
+   "%_of_vocabulary": 0.881,
+   "actual_coverage_%": 70.0
+  },
+  {
+   "coverage_%": 75,
+   "types_needed": 43015,
+   "%_of_vocabulary": 1.452,
+   "actual_coverage_%": 75.0
+  },
+  {
+   "coverage_%": 80,
+   "types_needed": 76401,
+   "%_of_vocabulary": 2.579,
+   "actual_coverage_%": 80.0
+  },
+  {
+   "coverage_%": 85,
+   "types_needed": 152908,
+   "%_of_vocabulary": 5.161,
+   "actual_coverage_%": 85.0
+  },
+  {
+   "coverage_%": 90,
+   "types_needed": 366404,
+   "%_of_vocabulary": 12.368,
+   "actual_coverage_%": 90.0
+  },
+  {
+   "coverage_%": 95,
+   "types_needed": 1078848,
+   "%_of_vocabulary": 36.415,
+   "actual_coverage_%": 95.0
+  },
+  {
+   "coverage_%": 98,
+   "types_needed": 2161130,
+   "%_of_vocabulary": 72.946,
+   "actual_coverage_%": 98.0
+  },
+  {
+   "coverage_%": 99,
+   "types_needed": 2561880,
+   "%_of_vocabulary": 86.473,
+   "actual_coverage_%": 99.0
+  },
+  {
+   "coverage_%": 100,
+   "types_needed": 2962630,
+   "%_of_vocabulary": 100.0,
+   "actual_coverage_%": 100.0
+  }
+ ],
+ "coverage_by_source": {
+  "wiki": [
+   {
+    "coverage_%": 10,
+    "types_needed": 25,
+    "%_of_vocabulary": 0.002,
+    "actual_coverage_%": 10.011
+   },
+   {
+    "coverage_%": 20,
+    "types_needed": 186,
+    "%_of_vocabulary": 0.012,
+    "actual_coverage_%": 20.018
+   },
+   {
+    "coverage_%": 25,
+    "types_needed": 361,
+    "%_of_vocabulary": 0.023,
+    "actual_coverage_%": 25.019
+   },
+   {
+    "coverage_%": 30,
+    "types_needed": 635,
+    "%_of_vocabulary": 0.04,
+    "actual_coverage_%": 30.008
+   },
+   {
+    "coverage_%": 40,
+    "types_needed": 1695,
+    "%_of_vocabulary": 0.106,
+    "actual_coverage_%": 40.005
+   },
+   {
+    "coverage_%": 50,
+    "types_needed": 3986,
+    "%_of_vocabulary": 0.25,
+    "actual_coverage_%": 50.003
+   },
+   {
+    "coverage_%": 60,
+    "types_needed": 8905,
+    "%_of_vocabulary": 0.559,
+    "actual_coverage_%": 60.001
+   },
+   {
+    "coverage_%": 70,
+    "types_needed": 20622,
+    "%_of_vocabulary": 1.295,
+    "actual_coverage_%": 70.0
+   },
+   {
+    "coverage_%": 75,
+    "types_needed": 33009,
+    "%_of_vocabulary": 2.073,
+    "actual_coverage_%": 75.0
+   },
+   {
+    "coverage_%": 80,
+    "types_needed": 56191,
+    "%_of_vocabulary": 3.528,
+    "actual_coverage_%": 80.0
+   },
+   {
+    "coverage_%": 85,
+    "types_needed": 106045,
+    "%_of_vocabulary": 6.659,
+    "actual_coverage_%": 85.0
+   },
+   {
+    "coverage_%": 90,
+    "types_needed": 235063,
+    "%_of_vocabulary": 14.761,
+    "actual_coverage_%": 90.0
+   },
+   {
+    "coverage_%": 95,
+    "types_needed": 648964,
+    "%_of_vocabulary": 40.751,
+    "actual_coverage_%": 95.0
+   },
+   {
+    "coverage_%": 98,
+    "types_needed": 1215089,
+    "%_of_vocabulary": 76.3,
+    "actual_coverage_%": 98.0
+   },
+   {
+    "coverage_%": 99,
+    "types_needed": 1403797,
+    "%_of_vocabulary": 88.15,
+    "actual_coverage_%": 99.0
+   },
+   {
+    "coverage_%": 100,
+    "types_needed": 1592505,
+    "%_of_vocabulary": 100.0,
+    "actual_coverage_%": 100.0
+   }
+  ],
+  "lit": [
+   {
+    "coverage_%": 10,
+    "types_needed": 47,
+    "%_of_vocabulary": 0.003,
+    "actual_coverage_%": 10.052
+   },
+   {
+    "coverage_%": 20,
+    "types_needed": 259,
+    "%_of_vocabulary": 0.018,
+    "actual_coverage_%": 20.017
+   },
+   {
+    "coverage_%": 25,
+    "types_needed": 493,
+    "%_of_vocabulary": 0.034,
+    "actual_coverage_%": 25.0
+   },
+   {
+    "coverage_%": 30,
+    "types_needed": 888,
+    "%_of_vocabulary": 0.061,
+    "actual_coverage_%": 30.005
+   },
+   {
+    "coverage_%": 40,
+    "types_needed": 2410,
+    "%_of_vocabulary": 0.166,
+    "actual_coverage_%": 40.003
+   },
+   {
+    "coverage_%": 50,
+    "types_needed": 6008,
+    "%_of_vocabulary": 0.413,
+    "actual_coverage_%": 50.001
+   },
+   {
+    "coverage_%": 60,
+    "types_needed": 14827,
+    "%_of_vocabulary": 1.018,
+    "actual_coverage_%": 60.001
+   },
+   {
+    "coverage_%": 70,
+    "types_needed": 38838,
+    "%_of_vocabulary": 2.667,
+    "actual_coverage_%": 70.0
+   },
+   {
+    "coverage_%": 75,
+    "types_needed": 66254,
+    "%_of_vocabulary": 4.55,
+    "actual_coverage_%": 75.0
+   },
+   {
+    "coverage_%": 80,
+    "types_needed": 119541,
+    "%_of_vocabulary": 8.21,
+    "actual_coverage_%": 80.0
+   },
+   {
+    "coverage_%": 85,
+    "types_needed": 230796,
+    "%_of_vocabulary": 15.85,
+    "actual_coverage_%": 85.0
+   },
+   {
+    "coverage_%": 90,
+    "types_needed": 457976,
+    "%_of_vocabulary": 31.452,
+    "actual_coverage_%": 90.0
+   },
+   {
+    "coverage_%": 95,
+    "types_needed": 943974,
+    "%_of_vocabulary": 64.828,
+    "actual_coverage_%": 95.0
+   },
+   {
+    "coverage_%": 98,
+    "types_needed": 1251265,
+    "%_of_vocabulary": 85.931,
+    "actual_coverage_%": 98.0
+   },
+   {
+    "coverage_%": 99,
+    "types_needed": 1353695,
+    "%_of_vocabulary": 92.966,
+    "actual_coverage_%": 99.0
+   },
+   {
+    "coverage_%": 100,
+    "types_needed": 1456125,
+    "%_of_vocabulary": 100.0,
+    "actual_coverage_%": 100.0
+   }
+  ],
+  "web": [
+   {
+    "coverage_%": 10,
+    "types_needed": 37,
+    "%_of_vocabulary": 0.004,
+    "actual_coverage_%": 10.014
+   },
+   {
+    "coverage_%": 20,
+    "types_needed": 191,
+    "%_of_vocabulary": 0.019,
+    "actual_coverage_%": 20.012
+   },
+   {
+    "coverage_%": 25,
+    "types_needed": 334,
+    "%_of_vocabulary": 0.034,
+    "actual_coverage_%": 25.013
+   },
+   {
+    "coverage_%": 30,
+    "types_needed": 556,
+    "%_of_vocabulary": 0.056,
+    "actual_coverage_%": 30.001
+   },
+   {
+    "coverage_%": 40,
+    "types_needed": 1365,
+    "%_of_vocabulary": 0.137,
+    "actual_coverage_%": 40.008
+   },
+   {
+    "coverage_%": 50,
+    "types_needed": 3037,
+    "%_of_vocabulary": 0.306,
+    "actual_coverage_%": 50.001
+   },
+   {
+    "coverage_%": 60,
+    "types_needed": 6598,
+    "%_of_vocabulary": 0.664,
+    "actual_coverage_%": 60.0
+   },
+   {
+    "coverage_%": 70,
+    "types_needed": 14903,
+    "%_of_vocabulary": 1.5,
+    "actual_coverage_%": 70.0
+   },
+   {
+    "coverage_%": 75,
+    "types_needed": 23426,
+    "%_of_vocabulary": 2.358,
+    "actual_coverage_%": 75.0
+   },
+   {
+    "coverage_%": 80,
+    "types_needed": 39276,
+    "%_of_vocabulary": 3.954,
+    "actual_coverage_%": 80.0
+   },
+   {
+    "coverage_%": 85,
+    "types_needed": 72932,
+    "%_of_vocabulary": 7.342,
+    "actual_coverage_%": 85.0
+   },
+   {
+    "coverage_%": 90,
+    "types_needed": 159401,
+    "%_of_vocabulary": 16.047,
+    "actual_coverage_%": 90.0
+   },
+   {
+    "coverage_%": 95,
+    "types_needed": 445265,
+    "%_of_vocabulary": 44.826,
+    "actual_coverage_%": 95.0
+   },
+   {
+    "coverage_%": 98,
+    "types_needed": 774100,
+    "%_of_vocabulary": 77.93,
+    "actual_coverage_%": 98.0
+   },
+   {
+    "coverage_%": 99,
+    "types_needed": 883712,
+    "%_of_vocabulary": 88.965,
+    "actual_coverage_%": 99.0
+   },
+   {
+    "coverage_%": 100,
+    "types_needed": 993323,
+    "%_of_vocabulary": 100.0,
+    "actual_coverage_%": 100.0
+   }
+  ]
+ },
+ "zipf": {
+  "Raw": {
+   "s": 0.852,
+   "intercept": 6.12,
+   "R2": 0.99633
+  },
+  "Clean (all)": {
+   "s": 0.863,
+   "intercept": 6.17,
+   "R2": 0.99463
+  },
+  "Kannada Wikipedia": {
+   "s": 0.8605,
+   "intercept": 5.844,
+   "R2": 0.99509
+  },
+  "Kannada Wikisource (literature)": {
+   "s": 0.8778,
+   "intercept": 5.597,
+   "R2": 0.99527
+  },
+  "Sangraha web text": {
+   "s": 0.9004,
+   "intercept": 5.773,
+   "R2": 0.99225
+  }
+ },
+ "heaps": {
+  "wiki": {
+   "K": 7.442,
+   "beta": 0.7354
+  },
+  "lit": {
+   "K": 13.367,
+   "beta": 0.7134
+  },
+  "web": {
+   "K": 10.911,
+   "beta": 0.7049
+  }
+ },
+ "size_matched": {
+  "wiki": {
+   "types_in_first_1M_tokens": 191291,
+   "TTR_at_1M": 0.1913,
+   "types_in_first_5M_tokens": 642826,
+   "TTR_at_5M": 0.1286
+  },
+  "lit": {
+   "types_in_first_1M_tokens": 258518,
+   "TTR_at_1M": 0.2585,
+   "types_in_first_5M_tokens": 786158,
+   "TTR_at_5M": 0.1572
+  },
+  "web": {
+   "types_in_first_1M_tokens": 187765,
+   "TTR_at_1M": 0.1878,
+   "types_in_first_5M_tokens": 578913,
+   "TTR_at_5M": 0.1158
+  }
+ },
+ "frequency_spectrum": [
+  {
+   "frequency": 1,
+   "num_types": 1763813,
+   "%_of_types": 59.54
+  },
+  {
+   "frequency": 2,
+   "num_types": 488667,
+   "%_of_types": 16.49
+  },
+  {
+   "frequency": 3,
+   "num_types": 175630,
+   "%_of_types": 5.93
+  },
+  {
+   "frequency": 4,
+   "num_types": 103129,
+   "%_of_types": 3.48
+  },
+  {
+   "frequency": 5,
+   "num_types": 62975,
+   "%_of_types": 2.13
+  },
+  {
+   "frequency": 6,
+   "num_types": 46734,
+   "%_of_types": 1.58
+  },
+  {
+   "frequency": 7,
+   "num_types": 33870,
+   "%_of_types": 1.14
+  },
+  {
+   "frequency": 8,
+   "num_types": 27288,
+   "%_of_types": 0.92
+  },
+  {
+   "frequency": 9,
+   "num_types": 21370,
+   "%_of_types": 0.72
+  },
+  {
+   "frequency": 10,
+   "num_types": 17973,
+   "%_of_types": 0.61
+  },
+  {
+   "frequency": ">10",
+   "num_types": 221181,
+   "%_of_types": 7.47
+  }
+ ],
+ "hapax_sample_size": 3000,
+ "hapax_with_1edit_frequent_neighbour": 461,
+ "hapax_with_1edit_frequent_neighbour_pct": 15.4,
+ "top30_raw": [
+  [
+   "ಮತ್ತು",
+   734353
+  ],
+  [
+   "ಈ",
+   443106
+  ],
+  [
+   "ಎಂದು",
+   230212
+  ],
+  [
+   "ಒಂದು",
+   209607
+  ],
+  [
+   "ಅವರು",
+   148941
+  ],
+  [
+   "ಹಾಗೂ",
+   137560
+  ],
+  [
+   "ಇದು",
+   131451
+  ],
+  [
+   "ಅಥವಾ",
+   122918
+  ],
+  [
+   "ಮೇಲೆ",
+   115204
+  ],
+  [
+   "ಅವರ",
+   114109
+  ],
+  [
+   "ಎಂಬ",
+   113252
+  ],
+  [
+   "-",
+   103233
+  ],
+  [
+   "ಆ",
+   101043
+  ],
+  [
+   "ತನ್ನ",
+   97683
+  ],
+  [
+   "ಆದರೆ",
+   95445
+  ],
+  [
+   "ತಮ್ಮ",
+   84770
+  ],
+  [
+   "ಮೂಲಕ",
+   69109
+  ],
+  [
+   "ಕೆಲವು",
+   67515
+  ],
+  [
+   "ಹೆಚ್ಚು",
+   65894
+  ],
+  [
+   "ಬಗ್ಗೆ",
+   61546
+  ],
+  [
+   "ನಂತರ",
+   59371
+  ],
+  [
+   "ಎರಡು",
+   58740
+  ],
+  [
+   "ಅನೇಕ",
+   55230
+  ],
+  [
+   "ಅದರ",
+   52874
+  ],
+  [
+   "ಅದು",
+   50502
+  ],
+  [
+   "ರಲ್ಲಿ",
+   48196
+  ],
+  [
+   "ಇದನ್ನು",
+   47447
+  ],
+  [
+   "ಇದರ",
+   47027
+  ],
+  [
+   "ಮೊದಲ",
+   45825
+  ],
+  [
+   "|",
+   44128
+  ]
+ ],
+ "top30_clean": [
+  [
+   "ಮತ್ತು",
+   716869
+  ],
+  [
+   "ಈ",
+   446489
+  ],
+  [
+   "ಎಂದು",
+   234605
+  ],
+  [
+   "ಒಂದು",
+   215832
+  ],
+  [
+   "ಅವರು",
+   156263
+  ],
+  [
+   "ಇದು",
+   138858
+  ],
+  [
+   "ಹಾಗೂ",
+   132329
+  ],
+  [
+   "ಅಥವಾ",
+   125052
+  ],
+  [
+   "ಮೇಲೆ",
+   117895
+  ],
+  [
+   "ಅವರ",
+   114770
+  ],
+  [
+   "ಎಂಬ",
+   114163
+  ],
+  [
+   "ಆದರೆ",
+   109693
+  ],
+  [
+   "ಆ",
+   104700
+  ],
+  [
+   "ತನ್ನ",
+   98137
+  ],
+  [
+   "ತಮ್ಮ",
+   85278
+  ],
+  [
+   "ನಂತರ",
+   74452
+  ],
+  [
+   "ಮೂಲಕ",
+   72464
+  ],
+  [
+   "ಹೆಚ್ಚು",
+   70187
+  ],
+  [
+   "ಕೆಲವು",
+   68340
+  ],
+  [
+   "ಬಗ್ಗೆ",
+   61973
+  ],
+  [
+   "ಎರಡು",
+   60340
+  ],
+  [
+   "ಅನೇಕ",
+   55536
+  ],
+  [
+   "ಅದರ",
+   53115
+  ],
+  [
+   "ಅದು",
+   52647
+  ],
+  [
+   "ಇದನ್ನು",
+   48668
+  ],
+  [
+   "ಇದರ",
+   47387
+  ],
+  [
+   "ಮೊದಲ",
+   45657
+  ],
+  [
+   "ಇತರ",
+   42526
+  ],
+  [
+   "ಹೊಸ",
+   40707
+  ],
+  [
+   "ಆಫ್",
+   40115
+  ]
+ ],
+ "top10_by_source": {
+  "wiki": [
+   [
+    "ಮತ್ತು",
+    475682
+   ],
+   [
+    "ಈ",
+    190695
+   ],
+   [
+    "ಒಂದು",
+    115504
+   ],
+   [
+    "ಅವರು",
+    96998
+   ],
+   [
+    "ಎಂದು",
+    96972
+   ],
+   [
+    "ಇದು",
+    83935
+   ],
+   [
+    "ಅಥವಾ",
+    78554
+   ],
+   [
+    "ಅವರ",
+    67099
+   ],
+   [
+    "ಹಾಗೂ",
+    62811
+   ],
+   [
+    "ಎಂಬ",
+    55783
+   ]
+  ],
+  "lit": [
+   [
+    "ಈ",
+    122824
+   ],
+   [
+    "ಮತ್ತು",
+    117581
+   ],
+   [
+    "ಒಂದು",
+    57513
+   ],
+   [
+    "ಆ",
+    42802
+   ],
+   [
+    "ಎಂದು",
+    38144
+   ],
+   [
+    "ಮೇಲೆ",
+    36885
+   ],
+   [
+    "ಎಂಬ",
+    36366
+   ],
+   [
+    "ತನ್ನ",
+    29722
+   ],
+   [
+    "ಆದರೆ",
+    28121
+   ],
+   [
+    "ಹಾಗೂ",
+    26962
+   ]
+  ],
+  "web": [
+   [
+    "ಈ",
+    132970
+   ],
+   [
+    "ಮತ್ತು",
+    123606
+   ],
+   [
+    "ಎಂದು",
+    99489
+   ],
+   [
+    "ಅವರು",
+    46716
+   ],
+   [
+    "ಒಂದು",
+    42815
+   ],
+   [
+    "ಹಾಗೂ",
+    42556
+   ],
+   [
+    "ಆದರೆ",
+    36677
+   ],
+   [
+    "ಅವರ",
+    32489
+   ],
+   [
+    "ಇದು",
+    30084
+   ],
+   [
+    "ಬಗ್ಗೆ",
+    29021
+   ]
+  ]
+ }
+}

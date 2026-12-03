@@ -1,0 +1,75 @@
+{
+ "zipf": {
+  "Raw": {
+   "s": 0.852,
+   "intercept": 6.12,
+   "R2": 0.99633
+  },
+  "Clean (all)": {
+   "s": 0.863,
+   "intercept": 6.17,
+   "R2": 0.99463
+  },
+  "Kannada Wikipedia": {
+   "s": 0.8605,
+   "intercept": 5.844,
+   "R2": 0.99509
+  },
+  "Kannada Wikisource (literature)": {
+   "s": 0.8778,
+   "intercept": 5.597,
+   "R2": 0.99527
+  },
+  "Sangraha web text": {
+   "s": 0.9004,
+   "intercept": 5.773,
+   "R2": 0.99225
+  }
+ },
+ "heaps": {
+  "wiki": {
+   "K": 7.442,
+   "beta": 0.7354
+  },
+  "lit": {
+   "K": 13.367,
+   "beta": 0.7134
+  },
+  "web": {
+   "K": 10.911,
+   "beta": 0.7049
+  }
+ },
+ "size_matched": {
+  "wiki": {
+   "types_in_first_1M_tokens": 191291,
+   "TTR_at_1M": 0.1913,
+   "types_in_first_5M_tokens": 642826,
+   "TTR_at_5M": 0.1286
+  },
+  "lit": {
+   "types_in_first_1M_tokens": 258518,
+   "TTR_at_1M": 0.2585,
+   "types_in_first_5M_tokens": 786158,
+   "TTR_at_5M": 0.1572
+  },
+  "web": {
+   "types_in_first_1M_tokens": 187765,
+   "TTR_at_1M": 0.1878,
+   "types_in_first_5M_tokens": 578913,
+   "TTR_at_5M": 0.1158
+  }
+ },
+ "hapax_with_1edit_frequent_neighbour_pct": 15.4
+}
+{'corpus': 'ALL', 'version': 'RAW (whitespace, S0)', 'tokens': 43476391, 'types': 4705576, 'ttr': 0.108233, 'hapax': 3080515, 'hapax_pct_of_types': 65.47, 'guiraud_R': 713.65}
+{'corpus': 'ALL', 'version': 'after punctuation split (S5)', 'tokens': 42098111, 'types': 3139543, 'ttr': 0.074577, 'hapax': 1882286, 'hapax_pct_of_types': 59.95, 'guiraud_R': 483.88}
+{'corpus': 'ALL', 'version': 'CLEAN (S8)', 'tokens': 40075035, 'types': 2962630, 'ttr': 0.073927, 'hapax': 1763813, 'hapax_pct_of_types': 59.54, 'guiraud_R': 467.99}
+{'corpus': 'wiki', 'version': 'RAW (S0)', 'tokens': 20801468, 'types': 2614824, 'ttr': 0.125704, 'hapax': 1828554, 'hapax_pct_of_types': 69.93, 'guiraud_R': 573.32}
+{'corpus': 'wiki', 'version': 'CLEAN (S8)', 'tokens': 18870833, 'types': 1592505, 'ttr': 0.08439, 'hapax': 1014494, 'hapax_pct_of_types': 63.7, 'guiraud_R': 366.59}
+{'corpus': 'lit', 'version': 'RAW (S0)', 'tokens': 10674722, 'types': 1934927, 'ttr': 0.181263, 'hapax': 1363691, 'hapax_pct_of_types': 70.48, 'guiraud_R': 592.22}
+{'corpus': 'lit', 'version': 'CLEAN (S8)', 'tokens': 10243027, 'types': 1456125, 'ttr': 0.142158, 'hapax': 971996, 'hapax_pct_of_types': 66.75, 'guiraud_R': 454.97}
+{'corpus': 'web', 'version': 'RAW (S0)', 'tokens': 12000201, 'types': 1466414, 'ttr': 0.122199, 'hapax': 1013452, 'hapax_pct_of_types': 69.11, 'guiraud_R': 423.31}
+{'corpus': 'web', 'version': 'CLEAN (S8)', 'tokens': 10961175, 'types': 993323, 'ttr': 0.090622, 'hapax': 649832, 'hapax_pct_of_types': 65.42, 'guiraud_R': 300.03}
+coverage clean: [(10, 38), (20, 231), (25, 439), (30, 763), (40, 2007), (50, 4738), (60, 10814), (70, 26098), (75, 43015), (80, 76401), (85, 152908), (90, 366404), (95, 1078848), (98, 2161130), (99, 2561880), (100, 2962630)]
+coverage raw:   [(10, 46), (20, 299), (25, 587), (30, 1069), (40, 3016), (50, 7599), (60, 18909), (70, 51595), (75, 92510), (80, 181759), (85, 399938), (90, 991499), (95, 2531757), (98, 3836049), (99, 4270813), (100, 4705576)]

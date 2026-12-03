@@ -1,0 +1,28 @@
+{
+  "wiki": {
+    "docs": 35911,
+    "paragraphs": 1000604,
+    "whitespace_tokens": 20801468,
+    "file": "corpus\\extracted\\wiki.txt"
+  },
+  "lit": {
+    "docs": 94337,
+    "paragraphs": 2002353,
+    "whitespace_tokens": 22565333,
+    "file": "corpus\\extracted\\lit.txt",
+    "namespaces": [
+      "0",
+      "104"
+    ]
+  },
+  "web": {
+    "docs": 47366,
+    "paragraphs": 397708,
+    "whitespace_tokens": 12000201,
+    "file": "corpus\\extracted\\web.txt",
+    "shards_used": [
+      "sangraha_kan_0.parquet",
+      "sangraha_kan_1.parquet"
+    ]
+  }
+}

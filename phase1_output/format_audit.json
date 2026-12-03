@@ -1,0 +1,112 @@
+{
+  "files": [
+    {
+      "stage": "downloaded",
+      "file": "data\\raw\\dumps\\knwiki.xml.bz2",
+      "file_cmd": "bzip2 compressed data, block size = 900k"
+    },
+    {
+      "stage": "downloaded",
+      "file": "data\\raw\\dumps\\knwikisource.xml.bz2",
+      "file_cmd": "bzip2 compressed data, block size = 900k"
+    },
+    {
+      "stage": "downloaded",
+      "file": "data\\raw\\web\\sangraha_kan_0.parquet",
+      "file_cmd": "Apache Parquet"
+    },
+    {
+      "stage": "downloaded",
+      "file": "data\\raw\\web\\sangraha_kan_1.parquet",
+      "file_cmd": "Apache Parquet"
+    },
+    {
+      "stage": "decompressed (bzcat | head)",
+      "file": "data\\raw\\dumps\\knwiki.xml.bz2 -> xml",
+      "file_cmd": "HTML document, Unicode text, UTF-8 text, with very long lines (377)"
+    },
+    {
+      "stage": "decompressed (bzcat | head)",
+      "file": "data\\raw\\dumps\\knwikisource.xml.bz2 -> xml",
+      "file_cmd": "HTML document, Unicode text, UTF-8 text"
+    },
+    {
+      "stage": "extracted plain text",
+      "file": "corpus\\extracted\\wiki.txt",
+      "file_cmd": "Unicode text, UTF-8 text, with very long lines (805)",
+      "after_dos2unix": "Unicode text, UTF-8 text, with very long lines (805)",
+      "iconv": "iconv: valid UTF-8, no conversion needed",
+      "dos2unix": "dos2unix: converting file /c/Users/mohak/Documents/NLP_EL_Phase1/corpus/extracted/wiki.txt to Unix format...",
+      "bytes": 470941337,
+      "bom": false,
+      "crlf_lines": 0,
+      "nul_bytes": 0,
+      "invalid_utf8_chars": 11,
+      "invisible_chars": {
+        "U+200B": 1073,
+        "U+00AD": 923,
+        "U+200E": 85,
+        "U+FEFF": 74,
+        "U+200F": 6,
+        "U+2028": 1
+      }
+    },
+    {
+      "stage": "extracted plain text",
+      "file": "corpus\\extracted\\lit.txt",
+      "file_cmd": "Unicode text, UTF-8 text",
+      "after_dos2unix": "Unicode text, UTF-8 text",
+      "iconv": "iconv: valid UTF-8, no conversion needed",
+      "dos2unix": "dos2unix: converting file /c/Users/mohak/Documents/NLP_EL_Phase1/corpus/extracted/lit.txt to Unix format...",
+      "bytes": 246593459,
+      "bom": false,
+      "crlf_lines": 0,
+      "nul_bytes": 0,
+      "invalid_utf8_chars": 5,
+      "invisible_chars": {
+        "U+FEFF": 1618,
+        "U+200E": 53,
+        "U+200B": 15,
+        "U+00AD": 8
+      }
+    },
+    {
+      "stage": "extracted plain text",
+      "file": "corpus\\extracted\\web.txt",
+      "file_cmd": "Unicode text, UTF-8 text, with very long lines (531)",
+      "after_dos2unix": "Unicode text, UTF-8 text, with very long lines (531)",
+      "iconv": "iconv: valid UTF-8, no conversion needed",
+      "dos2unix": "dos2unix: converting file /c/Users/mohak/Documents/NLP_EL_Phase1/corpus/extracted/web.txt to Unix format...",
+      "bytes": 255515132,
+      "bom": false,
+      "crlf_lines": 0,
+      "nul_bytes": 0,
+      "invalid_utf8_chars": 30,
+      "invisible_chars": {
+        "U+200E": 10
+      }
+    }
+  ],
+  "demo": [
+    [
+      "file sample_utf16_crlf.txt",
+      "Unicode text, UTF-16, little-endian text, with CRLF line terminators"
+    ],
+    [
+      "iconv -f UTF-16 -t UTF-8 sample_utf16_crlf.txt > sample_utf8_lf.txt",
+      "ok"
+    ],
+    [
+      "file sample_utf8_lf.txt",
+      "Unicode text, UTF-8 text, with CRLF line terminators"
+    ],
+    [
+      "dos2unix sample_utf8_lf.txt",
+      "dos2unix: converting file /c/Users/mohak/Documents/NLP_EL_Phase1/phase1_output/format_demo/sample_utf8_lf.txt to Unix format..."
+    ],
+    [
+      "file sample_utf8_lf.txt",
+      "Unicode text, UTF-8 text"
+    ]
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "wiki": {
+    "docs": 35911,
+    "paragraphs": 1000604,
+    "whitespace_tokens": 20801468,
+    "file": "corpus\\extracted\\wiki.txt"
+  },
+  "lit": {
+    "docs": 30351,
+    "paragraphs": 507714,
+    "whitespace_tokens": 10674722,
+    "file": "corpus\\extracted\\lit.txt",
+    "page_quality_counts": {
+      "0": 1346,
+      "1": 66759,
+      "2": 90,
+      "3": 1446,
+      "4": 14968
+    },
+    "kept_page_quality_levels": ">= 3",
+    "namespaces": [
+      "0",
+      "104"
+    ]
+  },
+  "web": {
+    "docs": 47366,
+    "paragraphs": 397708,
+    "whitespace_tokens": 12000201,
+    "file": "corpus\\extracted\\web.txt",
+    "shards_used": [
+      "sangraha_kan_0.parquet",
+      "sangraha_kan_1.parquet"
+    ]
+  }
+}

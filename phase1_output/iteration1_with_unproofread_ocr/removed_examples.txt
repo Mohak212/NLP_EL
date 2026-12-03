@@ -1,0 +1,432 @@
+
+===== S1 invisible_chars: 824,324 occurrences, 10 distinct =====
+  665,331  U+200C ZERO WIDTH NON-JOINER
+  113,252  U+200D ZERO WIDTH JOINER
+   43,280  U+FEFF ZERO WIDTH NO-BREAK SPACE
+    1,157  U+200B ZERO WIDTH SPACE
+      934  U+00AD SOFT HYPHEN
+      148  U+200E LEFT-TO-RIGHT MARK
+       80  U+202B RIGHT-TO-LEFT EMBEDDING
+       79  U+202C POP DIRECTIONAL FORMATTING
+       57  U+2060 WORD JOINER
+        6  U+200F RIGHT-TO-LEFT MARK
+
+===== S2 urls_markup: 475,409 occurrences, 5,631 distinct =====
+  284,203  |
+  177,878  ||
+    1,271  left
+      863  center
+      780  right
+      713  [[
+      703  ]]
+      672  {{
+      413  thumb
+      394  }}
+      202  Center
+      173  |||
+      128  ||||
+       81  Right
+       79  https://kannadanewsnow.
+       68  http://kannada,
+       42  Rediff.com
+       41  https://schema,
+       36  &amp;
+       33  https://www.
+       28  upright
+       26  archive.org
+       26  Left
+       24  alt=
+       22  http://Belgaum.nic.in/
+       18  http://www.
+       16  Amazon.com
+       15  __NOTOC__
+       15  ಸ್ಟುಡಿಯೋ.NET
+       15  &nbsp;
+       15  MyEmail.com
+       14  rediff.com
+       14  https://ssc.
+       14  ThatsKannada.com
+       14  Outlook.com
+       13  __TOC__
+       13  px
+       12  __FORCETOC__
+       12  kannadaprabha.com
+       11  Nobelprize.org
+
+===== S3 duplicate_paragraphs: 623,510 occurrences, 100,072 distinct =====
+   22,649  ಉಲ್ಲೇಖಗಳು
+    8,167  ________________
+    4,387  ಬಾಹ್ಯ ಕೊಂಡಿಗಳು
+    4,222  ಇತಿಹಾಸ
+    2,971  -
+    2,844  À À
+    2,488  ಬಾಹ್ಯ ಸಂಪರ್ಕಗಳು
+    1,750  0
+    1,727  Don't Miss!
+    1,584  ಶಿಕ್ಷಣ
+    1,456  ಹೊರಗಿನ ಕೊಂಡಿಗಳು
+    1,359  ಪ್ರಶಸ್ತಿಗಳು
+    1,306  ನಿಮ್ಮ
+    1,300  ಇಂತೀ
+    1,267  ಆರಂಭಿಕ ಜೀವನ
+    1,265  ಎನ್ನ
+    1,231  ಪ್ರಜಾವಾಣಿ ಫೇಸ್ಬುಕ್ ಪುಟವನ್ನುಫಾಲೋ ಮಾಡಿ.
+    1,230  ನೋಡಿ
+    1,150  ವೈಯಕ್ತಿಕ ಜೀವನ
+    1,078  ಜನನ
+    1,074  - Education ಪ್ರತಿಯೊಂದು ಕ್ಷೇತ್ರಕ್ಕೂ ಎಕ್ಸೆಲ್ ಏನು ಮಹತ್ವ?
+    1,052  ವಚನ
+    1,036  ಹವಾಮಾನ
+    1,012  ಆರ್ಥಿಕತೆ
+      993  ಪಾತ್ರವರ್ಗ
+      990  ಜನಸಂಖ್ಯೆ
+      982  ರಾಜಕೀಯ
+      980  ನಿಧನ
+      918  ಆಕರಗಳು
+      912  ಭೌಗೋಳಿಕ
+      903  ಉದ್ಯೋಗ
+      896  ತನ್ನ
+      886  ಸಾಕ್ಷರತೆ
+      881  ಇವನ್ನೂ ನೋಡಿ
+      881  ಟಿಪ್ಪಣಿಗಳು
+      874  - valign="bottom"
+      860  ಜೀವನ
+      841  ...
+      836  ಧರ್ಮ
+      832  11
+
+===== S4 non_kannada_paragraphs: 215,558 occurrences, 213,677 distinct =====
+        8  '); setTimeout(); //googletag.cmd.push(); googletag.cmd.push(); },300); } setTim
+        6  ________________________________________________________________________________
+        5  Chemistry in its element podcast (MP3) from the Royal Society of Chemistry's Che
+        5  1. The words "or Rajpramukh" omitted by the Constitution (Seventh Amendment) Act
+        4  Calculators: surface tensions , and densities, molarities and molalities of aque
+        4  Be it well. (On the date specified), when the maharajadhiraja raja-paramesvara v
+        3  .
+        3  4.
+        3  2.
+        3  1.
+        3  3.
+        3  6.
+        3  Email:
+        3  ,
+        3  ...
+        3  , ,
+        3  ....
+        3  Documentary on Karunbithil Shibira conducted by Vittal Ramamurthy and family – P
+        3  "
+        3  . .
+        3  2,
+        3  Adam Hardy, Indian Temple Architecture: Form and Transformation : the Karṇāṭa Dr
+        3  Adored be Sambhu, beauteous with the chamara-like crescent moon kissing his loft
+        3  a touchstone for (testing) gold the learned and poets, skilled among those who e
+        3  2. The words "or Rajpramukh" omitted by the Constitution (Seventh Amendment) Act
+        3  Provided that if and so often as a resolution approving the continuance in force
+        3  so far as it imposes, or prevent the State from making any law imposing, in the 
+        3  1. Subs. by the North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971), s.7
+        2  }
+        2  -
+        2  ¾õï
+        2  ''
+        2  ೧೯೮೦
+        2  ೧.
+        2  ೨.
+        2  ೩.
+        2  ೫.
+        2  ೩೩
+        2  2005
+        2  2006
+
+===== S5 punctuation: 10,409,429 occurrences, 6,381 distinct =====
+4,360,964  .
+2,758,975  ,
+  537,055  (
+  522,805  -
+  401,785  )
+  236,447  '
+  213,316  "
+  204,486  :
+  142,960  ;
+  126,773  ?
+  117,990  !
+   57,619  ),
+   46,072  ).
+   41,424  /
+   40,611  “
+   25,993  =
+   24,301  ”
+   23,407  –
+   19,429  ’
+   18,108  %
+   17,911  ..
+   17,835  *
+   17,555  .)
+   17,091  ...
+   16,883  [
+   15,115  ."
+   13,614  +
+   13,130  ‘
+   12,758  ]
+   12,716  :-
+   12,157  .\
+   10,317  `
+    8,900  .”
+    8,134  ।
+    7,789  ',
+    7,538  \
+    7,466  ?”
+    7,012  ?"
+    6,851  !!
+    6,680  ):
+
+===== S6 numbers: 1,876,760 occurrences, 161,688 distinct =====
+   63,408  1
+   45,368  2
+   36,844  3
+   30,948  5
+   28,587  4
+   23,682  ೧
+   21,152  6
+   20,137  10
+   18,836  ೨
+   18,236  8
+   16,520  ೩
+   16,322  7
+   14,406  000
+   14,025  11
+   12,959  ೪
+   12,942  20
+   12,753  12
+   12,483  9
+   12,409  ೫
+   11,517  15
+   11,388  0
+   10,905  ೬
+   10,092  30
+    8,955  ೧೦
+    8,385  14
+    8,044  50
+    8,028  25
+    7,915  18
+    7,849  19
+    7,845  16
+    7,655  13
+    7,366  ೭
+    7,127  ೮
+    6,644  ೯
+    6,559  100
+    6,456  17
+    6,150  24
+    6,137  40
+    6,016  ೧೨
+    5,796  21
+
+===== S6 digit_strip_fragments: 499,073 occurrences, 95,796 distinct =====
+  100,750  ರಲ್ಲಿ
+   61,467  ರ
+   29,604  ನೆಯ
+   26,302  ನೇ
+   21,443  ರಂದು
+   12,213  ರಿಂದ
+    5,737  ರಷ್ಟು
+    5,737  ಕ್ಕೆ
+    4,580  ಕ್ಕೂ
+    4,102  ರವರೆಗೆ
+    1,900  v
+    1,812  ಮೀ
+    1,648  n
+    1,584  ದ
+    1,359  x
+    1,351  ಟಿ
+    1,232  ಎ
+    1,190  ಕ್ಕಿಂತ
+    1,168  ಒದು
+    1,056  ನೆ
+    1,009  ಸ
+    1,004  ಕಿಮೀ
+      999  A
+      971  G
+      942  ಎದು
+      901  ಮ
+      890  GB
+      852  ಲಿ
+      812  ನ್ನು
+      807  D
+      789  ಜಿ
+      780  ಕ
+      766  ಅ
+      734  ನಿ
+      732  ಗ
+      712  ರ್
+      709  ರಿ
+      706  ರವರೆಗೂ
+      688  º
+      668  ಎಬ
+
+===== S7 latin: 334,264 occurrences, 63,793 distinct =====
+    4,488  S
+    3,994  C
+    3,803  A
+    3,624  x
+    2,974  I
+    2,943  U
+    2,800  n
+    2,484  II
+    2,415  of
+    2,326  ISBN
+    2,239  B
+    2,127  a
+    1,863  US
+    1,800  in
+    1,749  P
+    1,713  the
+    1,691  F
+    1,679  s
+    1,675  X
+    1,554  E
+    1,477  i
+    1,463  D
+    1,440  V
+    1,434  T
+    1,396  b
+    1,390  H
+    1,367  R
+    1,349  v
+    1,330  M
+    1,305  and
+    1,169  to
+    1,108  III
+    1,084  N
+    1,041  c
+    1,019  K
+    1,014  m
+      998  L
+      983  The
+      952  G
+      912  f
+
+===== S7 other_script: 35,374 occurrences, 23,464 distinct =====
+      360  α
+      273  ఆ
+      256  β
+      194  π
+      192  నా
+      124  చే
+      119  ¼
+      114  θ
+      111  μ
+      105  ు
+      103  σ
+       99  λ
+       91  γ
+       76  శా
+       73  ½
+       65  జ
+       62  µ
+       61  ̧Àಂ
+       58  δ
+       56  ల
+       53  డా
+       53  జె
+       52  ఓ
+       52  యు
+       52  ఒ
+       52  జీ
+       52  జే
+       51  వు
+       51  వా
+       49  డి
+       47  ఎందు
+       47  జి
+       44  ʼ
+       44  యే
+       42  µm
+       42  ని
+       42  وع
+       41  ఇల్ల
+       41  గే
+       40  నే
+
+===== S7 mixed: 115,063 occurrences, 65,417 distinct =====
+    1,836  ಸಂಸ್ಕøತ
+    1,327  ಸಂಸ್ಕøತಿಯ
+    1,324  ಸಾಂಸ್ಕøತಿಕ
+    1,254  ಸಂಸ್ಕøತಿ
+      723  nಈ
+      347  ಸಂಸ್ಕøತಿಗಳ
+      310  ಉತ್ಕøಷ್ಟ
+      290  ಸಂಸ್ಕøತಿಯನ್ನು
+      259  ವಿe್ಞÁನ
+      248  ವೈe್ಞÁನಿಕ
+      235  ಸಂಸ್ಕøತದಲ್ಲಿ
+      232  ಸಂಸ್ಕøತದ
+      226  ್ಯÀ
+      187  nಆದರೆ
+      181  ಸಂಸ್ಕøತಿಗೆ
+      160  nನಿಮ್ಮ
+      156  ಸಂಸ್ಕøತಿಗಳು
+      155  USನಲ್ಲಿ
+      151  UKಯಲ್ಲಿ
+      147  nನಾನು
+      134  e್ಞÁನ
+      133  ಸಂಸ್ಕøತಿಯಲ್ಲಿ
+      131  ಪರಿಷ್ಕøತ
+      128  ವಿಸ್ತøತ
+      127  IIನೇ
+      127  nನೀವು
+      126  ಸುಸಂಸ್ಕøತ
+      124  IIರ
+      116  UKಯ
+      109  nಇದು
+      108  USನ
+      108  nಒಂದು
+      106  ಸ್ಮøತಿ
+      106  nನಮ್ಮ
+      105  ್ನÀ
+      103  nನನ್ನ
+       98  ವಿe್ಞÁನಿ
+       91  nಬೆಂಗಳೂರು
+       85  ನಿಷ್ಕøಷ್ಟವಾಗಿ
+       85  nಇನ್ನು
+
+===== S8 invalid_orthography: 21,451 occurrences, 10,533 distinct =====
+    1,075  ್ನು
+      947  ಂ
+      691  ಃ
+      542  ು
+      241  ಸವಿಾಪಕ್ಕೆ
+      228  ಾ
+      175  ೀ
+      149  ್ಲ
+      146  ಸ್ವಾಮಿಾ
+      140  ಂದ
+      137  ್ರ
+      132  ಸವಿಾಪದಲ್ಲಿ
+      127  ್ತ
+      113  ಂದು
+      101  ಿ
+       95  ್ನೂ
+       82  ೂ
+       67  ಸಮಿಾಪಕ್ಕೆ
+       57  ಸಮಿಾಪದಲ್ಲಿ
+       52  ುವ
+       52  ಸವಿಾಪ
+       51  ಅಥವಾಾ
+       45  ಂಃ
+       44  ತಾಯಿಾ
+       43  ೀಕು
+       42  ಸವಿಾಪದ
+       40  ೆ
+       39  ಮಿಾ
+       37  ್ಟ
+       34  ವಿದ್ಯಾಥರ್ಿಗಳು
+       33  ಸವಿಾಪಿಸಿ
+       32  ಂತ
+       32  ಾಗಿ
+       32  ಸವಿಾ
+       31  ೃ
+       31  ್ಚ
+       31  ಂಟು
+       31  ಪ್ಿತ್ರಯಬಬನಿಗನ
+       30  ್ಫ
+       30  ್ಪ

@@ -1,0 +1,70 @@
+{
+ "per_source": {
+  "wiki": {
+   "paragraphs": 722502,
+   "naive_units": 1860585,
+   "rule_units": 1792625,
+   "sentences_kept": 1435104,
+   "fragments_no_final_mark": 325150,
+   "too_short(<2 words)": 13549,
+   "duplicates_removed": 18822,
+   "naive_splits_rejected": {
+    "abbreviation": 21443,
+    "initials": 40092,
+    "list_numbering": 7238,
+    "quotation+quotative_verb": 1029,
+    "latin_initial": 4526,
+    "next_word_lowercase_latin": 868
+   }
+  },
+  "lit": {
+   "paragraphs": 461640,
+   "naive_units": 1352241,
+   "rule_units": 1304853,
+   "sentences_kept": 729560,
+   "fragments_no_final_mark": 257684,
+   "too_short(<2 words)": 40732,
+   "duplicates_removed": 276877,
+   "naive_splits_rejected": {
+    "abbreviation": 15023,
+    "initials": 20849,
+    "list_numbering": 16397,
+    "quotation+quotative_verb": 3400,
+    "next_word_lowercase_latin": 253,
+    "latin_initial": 262
+   }
+  },
+  "web": {
+   "paragraphs": 357726,
+   "naive_units": 1144935,
+   "rule_units": 1057602,
+   "sentences_kept": 954200,
+   "fragments_no_final_mark": 55716,
+   "too_short(<2 words)": 27905,
+   "duplicates_removed": 19781,
+   "naive_splits_rejected": {
+    "initials": 53659,
+    "abbreviation": 27206,
+    "quotation+quotative_verb": 1867,
+    "next_word_lowercase_latin": 2547,
+    "list_numbering": 5708,
+    "latin_initial": 535
+   }
+  }
+ },
+ "total": {
+  "paragraphs": 1541868,
+  "naive_units": 4357761,
+  "rule_units": 4155080,
+  "sentences_kept": 3118864,
+  "fragments_no_final_mark": 638550,
+  "too_short(<2 words)": 82186,
+  "duplicates_removed": 315480,
+  "rejected:abbreviation": 63672,
+  "rejected:initials": 114600,
+  "rejected:list_numbering": 29343,
+  "rejected:quotation+quotative_verb": 6296,
+  "rejected:latin_initial": 5323,
+  "rejected:next_word_lowercase_latin": 3668
+ }
+}

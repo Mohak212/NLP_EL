@@ -1,0 +1,12 @@
+wiki done in 477 s
+lit done in 269 s
+web done in 279 s
+S0 raw                     tokens=  43,476,391 types= 4,705,576 hapax= 3,080,515
+S1 unicode_normalise       tokens=  43,475,277 types= 4,614,415 hapax= 3,007,435
+S2 markup_urls             tokens=  43,439,484 types= 4,579,644 hapax= 2,972,411
+S3 dedup_paragraphs        tokens=  42,199,184 types= 4,579,644 hapax= 2,995,071
+S4 language_filter         tokens=  41,534,846 types= 4,417,409 hapax= 2,881,556
+S5 punctuation_split       tokens=  42,098,111 types= 3,139,543 hapax= 1,882,286
+S6 numbers                 tokens=  40,435,937 types= 3,058,808 hapax= 1,828,789
+S7 foreign_script          tokens=  40,084,498 types= 2,967,315 hapax= 1,767,373
+S8 invalid_orthography     tokens=  40,075,035 types= 2,962,630 hapax= 1,763,813

@@ -34,3 +34,8 @@ logs/
 *.log
 .DS_Store
 Thumbs.db
+
+# Phase 1 large outputs (regenerate with phase1/ scripts)
+corpus/
+phase1_output/_work/
+phase1_output/freq_clean.tsv

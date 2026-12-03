@@ -1,0 +1,13 @@
+category,raw_tokens,percent,examples
+kannada_word,41128797,74.284,ಮತ್ತು | ಈ | ಎಂದು | ಒಂದು | ಆ | ಅವರು | ಹಾಗೂ | ಇದು
+kannada_word_with_punctuation,8340562,15.064,"ಇದೆ. | ಹೊಂದಿದೆ. | ಮಾಡಿದರು. | ಇಲ್ಲ. | ಆದರೆ, | ರಲ್ಲಿ, | ಇವೆ. | ನಂತರ,"
+latin_english,1870050,3.378,the | of | and | in | to | À | a | is
+punctuation_only,1181896,2.135,"| | - | || | : | . | ! | ? | ,"
+number,790492,1.428,1 | 2 | 3 | 5 | 11 | 4 | 10 | ೧
+kannada_with_invisible_char,652173,1.178,ಆಫ್‌ | ಅಂಡ್‌ | ಇನ್‌ | ವೆಬ್‌ಸೈಟ್ | ಆನ್‌ಲೈನ್ | ಐನ್‌ಸ್ಟೈನ್‌ | ಬ್ರಿಟಿಷ್‌ | ಇನ್‌ಸ್ಟಿಟ್ಯೂಟ್
+number_plus_kannada_suffix,559978,1.011,19ನೆಯ | 2ನೆಯ | 2008ರಲ್ಲಿ | 6ನೆಯ | 2007ರ | 2ನೇ | ಒ೦ದು | 20ನೆಯ
+number_with_punctuation,550610,0.994,"1. | 2. | 3. | 4. | 5. | 1, | ೧. | (1)"
+mixed_kannada_latin,140623,0.254,ಸಂಸ್ಕøತ | ಸಂಸ್ಕøತಿಯ | ಸಂಸ್ಕøತಿ | ಸಾಂಸ್ಕøತಿಕ | ವೈe್ಞÁನಿಕ | ಸಂಸ್ಕøತಿಗಳ | ಉತ್ಕøಷ್ಟ | ಸಂಸ್ಕøತದಲ್ಲಿ
+other_script (Devanagari etc.),114860,0.207,̧ÀÄ | ̧À | ̄É | ̧ÀA | ̧ÀÆ | ̈sÀÄ | α | ఆ
+other_mixed,30827,0.056,"﻿________________ | ﻿ಸರ್ಗ, | ﻿ಸಂಧಿ | ﻿- | ﻿ಕರ್ಣಾಟಕ | ﻿ | ﻿ಶ್ರೀ | ﻿ಅಶೋಕ"
+url_or_email,6134,0.011,"rediff.com | Rediff.com | https://kannadanewsnow. | https://censusindia.gov.in/ | http://members.tripod.com/~arvintripod/raj.html | IndiaNest.com | swissworld.org, | SPACE.com"
